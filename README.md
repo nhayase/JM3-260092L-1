@@ -2,6 +2,6 @@
 
 Here is our experimental data to proof our reproductivity.
 
-engrXiv: https://doi.org/10.31224/7866
+The journal is open access as follow.
 
-Proc. SPIE: https://doi.org/10.1117/12.3091139
+Journal of Micro/Nanopatterning, Materials, and Metrology: https://doi.org/10.1117/1.JMM.25.4.040501
